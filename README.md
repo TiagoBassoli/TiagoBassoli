@@ -12,7 +12,7 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
             src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=236ad3&label=LinkedIn&logo=Linked&logoColor=white&style=for-the-badge&labelColor=1155ba"
         />
     </a>
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+    <a href="mailto:tiagobasssoli@gmail.com">
         <img 
             alt="E-mail" 
             title="Entre em contato comigo" 
