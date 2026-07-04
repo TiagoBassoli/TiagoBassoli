@@ -9,14 +9,15 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
         <img 
             alt="Linkedin" 
             title="Perfil do LinkedIn" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=236ad3&label=LinkedIn&logo=Linked&logoColor=white&style=for-the-badge&labelColor=1155ba"
+            src="https://custom-icon-badges.demolab.com/badge/%20%20%20-0A66C2?logo=linke&logoColor=white&style=for-the-badge&labelColor=0A77C2&label=LinkedIn"
+            "
         />
     </a>
     <a href="mailto:tiagobasssoli@gmail.com">
         <img 
             alt="E-mail" 
             title="Entre em contato comigo" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=B3080F&label=g-mail&logo=gmail&logoColor=white&style=for-the-badge&labelColor=9B0007"
+            src="https://img.shields.io/badge/gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
         />
     </a>
     <a href="https://github.com/TiagoBassoli?tab=followers">
@@ -57,9 +58,10 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
     title="Visual Studio Code"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
 />
 
 <br/>
 <br/>
+
 
