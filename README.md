@@ -73,5 +73,3 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiagobassoli&theme=tokyonightlayout=compact&custom_title=Tecnologias" 
   />
 </p>
-- ⚡ Fun fact: ...
--->
