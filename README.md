@@ -5,7 +5,7 @@
 Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande do Sul. Realizei a Trilha de Análise de Dados da Hashtag Treinamentos e atualmente, estou criando projetos e me especializando ainda mais na área. Sempre fui apaixonado por tecnologia desde pequeno e meu sonho é crescer na área, enquanto agrego valor na vida das pessoas e melhoro o dia a dia de cada um, é um prazer conhecê-lo.
 
 <p align="left">
-    <a href="www.linkedin.com/in/tiago-gabriel-bassoli">
+    <a href="https://www.linkedin.com/in/tiago-gabriel-bassoli">
         <img 
             alt="Linkedin" 
             title="Perfil do LinkedIn" 
