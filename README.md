@@ -36,15 +36,6 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
 
 <img 
     align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<img 
-    align="left" 
     alt="SQL" 
     title="SQL"
     width="30px" 
@@ -52,14 +43,6 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" 
 />
 
-<img 
-    align="left" 
-    alt="Visual Studio Code" 
-    title="Visual Studio Code"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
-/>
 
 <img 
     align="left" 
@@ -79,8 +62,25 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
     src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Office_Excel_(2025%E2%80%93present).svg" width="40" height="40" alt="Excel"
 />
 
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Visual Studio Code" 
+    title="Visual Studio Code"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+/>
+
 
 <br/>
 <br/>
-
 
