@@ -74,7 +74,14 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
 ##
 
 ## Portfólio e Principais Projetos
-
-Em breve...
+### Análise de Inadimplência e Comportamento Financeiro
+<img align="right" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/An%C3%A1lise%20de%20Perfil%20de%20Inadimpl%C3%AAncia%20e%20Comportamento%20Financeiro/Imagens/panorama-da-carteira.png?raw=true">
+Projeto de dashboard desenvolvido com Power BI para mapear as principais causas de inadimplência na empresa Co operando. Permitindo entender o comportamento do cliente, fazer análises dinâmicas e de fácil compartilhamento com os responsáveis pela tomada de decisão. 
+Principais problemas relatados pelo requisitante: - Dificuldade de exportar os dados do sistema atual e manipular as informações em planilhas, macros e tabelas dinâmicas. - Segmentar dados por faixa etária, motivo de empréstimo, tipo de moradia e faixa de renda. - Medir a performance da agência neste ano e seus principais indicadores de desempenho
 <br/>
+<a href="https://app.powerbi.com/view?r=eyJrIjoiZjFkZDM4ZjgtZGU2ZC00OWY0LTk1MDgtYzZhMTI2ZThkMzJhIiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9" target="_blank">Clique aqui</a> e acesse o a solução desenvolvida para o cliente.
+<br>
+<a href="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/tree/main/An%C3%A1lise%20de%20Perfil%20de%20Inadimpl%C3%AAncia%20e%20Comportamento%20Financeiro" target="_blank">Clique aqui</a> e acesse o repositório no Github.
+
+<br><br>
 
