@@ -1,34 +1,22 @@
 # 👨‍💻 Tiago Gabriel Bassoli
 
-**`Estudante de Programação e Análise de Dados`**
+**`Estudante de Administração e Análise de Dados`**
 
-Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande do Sul. Realizei a Trilha de Análise de Dados da Hashtag Treinamentos e atualmente, estou criando projetos e me especializando ainda mais na área. Sempre fui apaixonado por tecnologia desde pequeno e meu sonho é crescer na área, enquanto agrego valor na vida das pessoas e melhoro o dia a dia de cada um, é um prazer conhecê-lo.
+Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande do Sul. Realizei a Trilha de Análise de Dados da Hashtag Treinamentos e me especializei com o Bruce Fonseca. Atualmente, estou criando projetos e procurando experiência prática na área. Sempre fui apaixonado por tecnologia desde pequeno e meu sonho é crescer com Dados, enquanto agrego valor na vida das pessoas e melhoro o dia a dia de cada um, é um prazer conhecê-lo.
 
-<p align="left">
-    <a href="https://www.linkedin.com/in/tiago-gabriel-bassoli">
-        <img 
-            alt="Linkedin" 
-            title="Perfil do LinkedIn" 
-            src="https://custom-icon-badges.demolab.com/badge/%20%20%20-0A66C2?logo=linke&logoColor=white&style=for-the-badge&labelColor=0A77C2&label=LinkedIn"
-            "
-        />
-    </a>
+---
+
+### 🔍 Onde pode me encontrar:
+<a href="www.linkedin.com/in/tiago-gabriel-bassoli">
+        <img title="Perfil do Linkedin" height ="40" width="40" src="https://github.com/TiagoBassoli/Portfolio/blob/main/social%20icons/linkedin.png?raw=true">
+</a>
     <a href="mailto:tiagobasssoli@gmail.com">
-        <img 
-            alt="E-mail" 
-            title="Entre em contato comigo" 
-            src="https://img.shields.io/badge/gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-        />
+        <img title="Entre em contato comigo" height="40" width="40" src="https://github.com/TiagoBassoli/Portfolio/blob/main/social%20icons/e-mail.png?raw=true">
     </a>
-    <a href="https://github.com/TiagoBassoli?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/TiagoBassoli?color=670E6c&labelColor=5B0E5B&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
+    <a href="https://github.com/TiagoBassoli">
+        <img title="Me siga aqui no Github" height="40" width="40" src="https://github.com/TiagoBassoli/Portfolio/blob/main/social%20icons/code.png?raw=true">
     </a>
-</p>
-
+    
 ---
 
 ### 🤖 Linguagens e Tecnologias
@@ -82,5 +70,11 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
 
 
 <br/>
+
+##
+
+## Portfólio e Principais Projetos
+
+Em breve...
 <br/>
 
