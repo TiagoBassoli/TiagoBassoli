@@ -74,8 +74,21 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
 ##
 
 ## Portfólio e Principais Projetos
+### Performance de Lojas
+<img align="right" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Performance%20das%20Lojas%20-%20BikeStores/Imagens/Dashboard.png?raw=true">
+Uma empresa imaginária de bicicletas, BikeStores, procurava entender como estava a performance de cada um de suas lojas nos EUA. Então, foram analisadas a performance anual de cada loja, como anda a receita, o número de pedidos, e o prazo médio das nossas entregas, as categorias de produto que mais estão gerando receita, as 5 mais mais vendidas, a evolução de pedidos em cada mês do ano, e onde estão espalhados os nossos clientes pelo mundo.
+Principais desafios: <br>
+
+- Desenvolver consulta no SQL para avaliar a performance de cada loja.
+- Relacionar diferentes campos de cada tabela, para uma análise mais completa e geral.
+- Criar tabela calendário para acompanhar as informações de maneira anual. <br> <br>
+<a href="https://app.powerbi.com/view?r=eyJrIjoiZTA0MzFmMTktYWFlMC00OGViLWJlZDgtYjQ0ZjAxZTkxMzU0IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9" target="_blank">Clique aqui</a> e acesse o a solução desenvolvida para o cliente. <br>
+<a href="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/tree/main/Performance%20das%20Lojas%20-%20BikeStores" target="_blank">Clique aqui</a> e acesse o repositório no Github.
+<br>
+
+
 ### Dashboard de Vendas
-<img align="right" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Dashboard%20de%20Vendas/Imagens/Dashboard%20Completo.png?raw=true">
+<img align="left" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Dashboard%20de%20Vendas/Imagens/Dashboard%20Completo.png?raw=true">
 Projeto desenvolvido para análise e entendimento das vendas de uma empresa de lubrificantes. O gerente precisava entender como estava performando em todas as cidades e regiões que estava incluso, vendas por tipo de produto, margem de lucro, custo e faturamento, podendo filtrar à vontade por ano, região, planta e business line conforme sua preferência.
 Principais desafios: <br>
 
@@ -87,7 +100,7 @@ Principais desafios: <br>
 <br>
 
 ### Análise de Inadimplência e Comportamento Financeiro
-<img align="left" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/An%C3%A1lise%20de%20Perfil%20de%20Inadimpl%C3%AAncia%20e%20Comportamento%20Financeiro/Imagens/panorama-da-carteira.png?raw=true">
+<img align="right" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/An%C3%A1lise%20de%20Perfil%20de%20Inadimpl%C3%AAncia%20e%20Comportamento%20Financeiro/Imagens/panorama-da-carteira.png?raw=true">
 Projeto de dashboard desenvolvido com Power BI para mapear as principais causas de inadimplência na empresa Co operando. Permitindo entender o comportamento do cliente, fazer análises dinâmicas e de fácil compartilhamento com os responsáveis pela tomada de decisão. 
 Principais desafios: <br>
 - Identificação e tratamento de valores inconsistentes (como clientes com mais de 100 anos de emprego).
