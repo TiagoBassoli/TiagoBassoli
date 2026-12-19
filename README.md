@@ -76,7 +76,7 @@ Olá, me chamo Tiago Gabriel Bassoli, tenho 18 anos e sou natural do Rio Grande 
 ## Portfólio e Principais Projetos
 ### Performance de Lojas
 <img align="right" width="500" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Performance%20das%20Lojas%20-%20BikeStores/Imagens/Dashboard.png?raw=true">
-Uma empresa imaginária de bicicletas, BikeStores, procurava entender como estava a performance de cada um de suas lojas nos EUA. Então, foram analisadas a performance anual de cada loja, como anda a receita, o número de pedidos, e o prazo médio das nossas entregas, as categorias de produto que mais estão gerando receita, as 5 mais mais vendidas, a evolução de pedidos em cada mês do ano, e onde estão espalhados os nossos clientes pelo mundo.
+Uma empresa imaginária de bicicletas, BikeStores, procurava entender como estava a performance de cada um de suas lojas nos EUA. Então, foram analisadas a performance anual de cada loja, como anda a receita, o número de pedidos, e o prazo médio das entregas, as categorias de produto que mais estão gerando receita, as 5 mais vendidas, a evolução de pedidos em cada mês do ano, e onde estão espalhados os seus clientes pelo mundo.
 Principais desafios: <br>
 
 - Desenvolver consulta no SQL para avaliar a performance de cada loja.
